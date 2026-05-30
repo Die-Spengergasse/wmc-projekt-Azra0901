@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wien Guide</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="app.js"></script>
+</head>
+<body>
+
+<header>
+    <br>
+    <h1>Wien Guide</h1>
+</header>
+
+<main>
+
+    <section>
+        <details>
+            <summary>Ziele in Wien</summary>
+
+            <div>
+                <input
+                    type="text"
+                    id="todoInput"
+                    placeholder="Neues Ziel hinzufügen..."
+                >
+
+                <button id="addTodoBtn">
+                    Hinzufügen
+                </button>
+
+                <ul id="todoList"></ul>
+            </div>
+
+        </details>
+    </section>
+
+    <section>
+        <h2>Sehenswürdigkeiten</h2>
+
+        <div>
+            <article>
+                <h3>Schloss Schönbrunn</h3>
+                <p>Ehemalige Sommerresidenz der Habsburger.</p>
+            </article>
+
+            <article>
+                <h3>Stephansdom</h3>
+                <p>Wahrzeichen Wiens.</p>
+            </article>
+
+            <article>
+                <h3>Belvedere</h3>
+                <p>Barockschloss mit Kunstsammlung.</p>
+            </article>
+        </div>
+    </section>
+
+    <section>
+        <h2>Cafés und Restaurants</h2>
+
+        <div>
+            <article>
+                <h3>Café Central</h3>
+                <p>Historisches Wiener Kaffeehaus.</p>
+            </article>
+
+            <article>
+                <h3>Naschmarkt</h3>
+                <p>Markt mit internationalen Spezialitäten.</p>
+            </article>
+        </div>
+    </section>
+
+    <section>
+        <h2>Museen</h2>
+
+        <div>
+            <article>
+                <h3>Kunsthistorisches Museum</h3>
+                <p>Eines der bedeutendsten Museen Europas.</p>
+            </article>
+
+            <article>
+                <h3>Albertina</h3>
+                <p>Berühmt für Kunstsammlung.</p>
+            </article>
+        </div>
+    </section>
+
+    <section>
+        <h2>Meine besuchten Orte</h2>
+
+        <div id="userPlaces"></div>
+    </section>
+
+    <section id="addPlaceSection">
+
+        <h2>Neuen Ort hinzufügen</h2>
+
+        <input type="text" id="placeName" placeholder="Name">
+        <input type="text" id="placeDescription" placeholder="Beschreibung">
+
+        <select id="placeCategory">
+            <option value="Sehenswürdigkeit">Sehenswürdigkeit</option>
+            <option value="Restaurant">Restaurant</option>
+            <option value="Museum">Museum</option>
+        </select>
+
+        <button id="addPlaceBtn">Hinzufügen</button>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>Hergestellt am © 2026</p>
+</footer>
+
+</body>
+</html>
